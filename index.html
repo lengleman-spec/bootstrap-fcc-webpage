@@ -203,7 +203,7 @@
                 <label for="exampleInputEmail1">Email address</label>
                 <input
                   type="email"
-                  class="form-control"
+                  class="form-control mb-2 mt-1"
                   id="exampleInputEmail1"
                   aria-describedby="emailHelp"
                   placeholder="Enter email" />
@@ -212,11 +212,24 @@
                 >
               </div>
               <!-- name -->
-              <input class="form-control" type="text" placeholder="Name" />
+              <div class="">
+                <input
+                  class="form-control my-4"
+                  type="text"
+                  placeholder="Name" />
+              </div>
 
               <!-- subject -->
-
-              <button type="submit" class="btn btn-primary">Submit</button>
+              <div>
+                <select class="form-control">
+                  <option>Technical question</option>
+                  <option>Support question</option>
+                  <option>FAQs</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary mt-5 mx-auto">
+                Submit
+              </button>
             </form>
           </div>
         </div>
